@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/Guruwomens/static/css/main.ace0fcee.css",
+    "main.js": "/Guruwomens/static/js/main.3c93c32d.js",
+    "static/js/453.620a9cd4.chunk.js": "/Guruwomens/static/js/453.620a9cd4.chunk.js",
+    "static/media/appoinment-bg.png": "/Guruwomens/static/media/appoinment-bg.b20ff32691213137495f.png",
+    "static/media/bg.svg": "/Guruwomens/static/media/bg.a4ed5a69c6e540a6f558.svg",
+    "static/media/bg.png": "/Guruwomens/static/media/bg.3937e21df6ab3d4df599.png",
+    "index.html": "/Guruwomens/index.html",
+    "main.ace0fcee.css.map": "/Guruwomens/static/css/main.ace0fcee.css.map",
+    "main.3c93c32d.js.map": "/Guruwomens/static/js/main.3c93c32d.js.map",
+    "453.620a9cd4.chunk.js.map": "/Guruwomens/static/js/453.620a9cd4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ace0fcee.css",
+    "static/js/main.3c93c32d.js"
+  ]
+}
